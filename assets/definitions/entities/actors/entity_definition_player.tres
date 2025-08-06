@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="EntityDefinition" load_steps=7 format=3 uid="uid://c13kerm353m7e"]
+
+[ext_resource type="Texture2D" uid="uid://g753by8ihevb" path="res://assets/resources/default_death_texture.tres" id="1_eqybp"]
+[ext_resource type="Script" uid="uid://bkpwgseowcv81" path="res://src/Entities/entity_definition.gd" id="1_js7ka"]
+[ext_resource type="Script" uid="uid://l1syhtu47klk" path="res://src/Entities/Actors/Components/ComponentDefinitions/fighter_component_definition.gd" id="2_iqfcy"]
+[ext_resource type="Texture2D" uid="uid://c2crugu74pwoj" path="res://assets/images/kenney_1bit_pack/monochrome_packed.png" id="2_qkhq4"]
+
+[sub_resource type="Resource" id="Resource_b0myl"]
+script = ExtResource("2_iqfcy")
+max_hp = 30
+power = 5
+defense = 2
+death_texture = ExtResource("1_eqybp")
+death_color = Color(0.545098, 0, 0, 1)
+metadata/_custom_type_script = "uid://l1syhtu47klk"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_goigo"]
+atlas = ExtResource("2_qkhq4")
+region = Rect2(400, 0, 16, 16)
+
+[resource]
+script = ExtResource("1_js7ka")
+name = "Player"
+texture = SubResource("AtlasTexture_goigo")
+color = null
+is_blocking_movement = null
+type = 2
+fighter_definition = SubResource("Resource_b0myl")
+ai_type = 1
+inventory_capacity = 26
+metadata/_custom_type_script = "uid://bkpwgseowcv81"

@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="EntityDefinition" load_steps=7 format=3 uid="uid://d3rvbpotnclpu"]
+
+[ext_resource type="Script" uid="uid://bkpwgseowcv81" path="res://src/Entities/entity_definition.gd" id="1_34ng1"]
+[ext_resource type="Script" uid="uid://l1syhtu47klk" path="res://src/Entities/Actors/Components/ComponentDefinitions/fighter_component_definition.gd" id="1_chaqc"]
+[ext_resource type="Texture2D" uid="uid://g753by8ihevb" path="res://assets/resources/default_death_texture.tres" id="1_x1j3b"]
+[ext_resource type="Texture2D" uid="uid://c2crugu74pwoj" path="res://assets/images/kenney_1bit_pack/monochrome_packed.png" id="2_jo12c"]
+
+[sub_resource type="Resource" id="Resource_x1j3b"]
+script = ExtResource("1_chaqc")
+max_hp = 10
+power = 3
+defense = 0
+death_texture = ExtResource("1_x1j3b")
+death_color = Color(0.545098, 0, 0, 1)
+metadata/_custom_type_script = "uid://l1syhtu47klk"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_chaqc"]
+atlas = ExtResource("2_jo12c")
+region = Rect2(400, 0, 16, 16)
+
+[resource]
+script = ExtResource("1_34ng1")
+name = "Orc"
+texture = SubResource("AtlasTexture_chaqc")
+color = Color(0.247059, 0.498039, 0.247059, 1)
+is_blocking_movement = true
+type = 2
+fighter_definition = SubResource("Resource_x1j3b")
+ai_type = 1
+inventory_capacity = 0
+metadata/_custom_type_script = "uid://bkpwgseowcv81"

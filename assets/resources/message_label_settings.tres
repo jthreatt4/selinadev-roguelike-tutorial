@@ -1,0 +1,6 @@
+[gd_resource type="LabelSettings" load_steps=2 format=3 uid="uid://cmvm3t2floyvn"]
+
+[ext_resource type="FontFile" uid="uid://cbryiqd7jbjpy" path="res://assets/fonts/Kenney Pixel.ttf" id="1_cttl4"]
+
+[resource]
+font = ExtResource("1_cttl4")
